@@ -1,0 +1,14 @@
+{
+  "best_model": "RandomForest",
+  "target": "units_sold",
+  "features": [
+    "category",
+    "brand",
+    "base_price",
+    "discount_pct",
+    "final_price",
+    "month",
+    "stock_level",
+    "unit_cost"
+  ]
+}
