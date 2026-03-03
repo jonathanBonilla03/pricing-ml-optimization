@@ -46,3 +46,11 @@ python src/plot_scenarios.py
 
 # 5) feature importance
 python src/feature_importance.py
+
+## Key Insights
+- Final price was the dominant driver of demand (~84% feature importance), confirming strong price elasticity effects.
+- Seasonality (month) contributed ~11.7% of variance, indicating cyclical demand trends.
+- Brand and category variables had limited marginal impact relative to pricing signals.
+
+## Example Scenario Insight
+For a sample SKU (SKU-06252), the simulator showed that 0% discount produced the highest predicted margin ($7,035), while a 5% discount slightly increased revenue but reduced margin ($6,127). This highlights the revenue–margin tradeoff and the value of scenario testing for pricing decisions.

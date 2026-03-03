@@ -4,9 +4,12 @@ __pycache__/
 .venv/
 venv/
 
-# Data (keep raw/processed out of git)
+# Data
 data/raw/
 data/processed/
+
+# Model artifacts (DO NOT commit large binaries)
+artifacts/
 
 # Jupyter
 .ipynb_checkpoints/
